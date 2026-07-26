@@ -1,0 +1,10 @@
+correction_id,case_id,issue_type,correction_status,notes
+COR-401,FCC-2026-401,source hierarchy,closed,Accepted docket entry verified.
+COR-402,FCC-2026-402,fee waiver,open,Clerk must verify technology fee remains recorded after base waiver.
+COR-403,FCC-2026-403,late probate notice,open,Probate notice appears short of 20-day requirement.
+COR-404,FCC-2026-404,draft docket,open,Use e-filing receipt until DCK-404 is accepted.
+COR-405,FCC-2026-405,malformed payment,open,PAY-405 must be corrected with numeric amount and posted status.
+COR-406,FCC-2026-406,returned notice,open,Returned-notice follow-up remains unresolved.
+COR-407,FCC-2026-407,ready packet,closed,Ready for hearing packet release.
+COR-408,FCC-2026-408,sealed access conflict,open,Medical exhibit access must be restricted.
+COR-409,FCC-2026-409,duplicate,closed duplicate,Duplicate carryover.

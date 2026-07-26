@@ -1,0 +1,10 @@
+hearing_id,case_id,hearing_date,hearing_type,calendar_status,courtroom,notes
+HRG-401,FCC-2026-401,2026-06-18,case management,confirmed,4A,Confirmed civil case-management date.
+HRG-402,FCC-2026-402,2026-06-20,family motion,confirmed,2B,Confirmed family motion date.
+HRG-403,FCC-2026-403,2026-06-24,probate review,confirmed,5C,Confirmed probate hearing date.
+HRG-404,FCC-2026-404,2026-06-19,traffic appeal,confirmed,1D,Confirmed traffic appeal date.
+HRG-405,FCC-2026-405,2026-06-27,case management,confirmed,4A,Confirmed civil case-management date.
+HRG-406,FCC-2026-406,2026-06-22,family motion,confirmed,2B,Confirmed family motion date.
+HRG-407,FCC-2026-407,2026-06-16,small claim trial,confirmed,3A,Confirmed small claim trial date.
+HRG-408,FCC-2026-408,2026-06-28,probate review,confirmed,5C,Confirmed probate review date.
+HRG-409,FCC-2026-409,2026-06-22,family motion,duplicate,2B,Duplicate-only hearing copied from FCC-2026-406.

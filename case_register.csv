@@ -1,0 +1,10 @@
+case_id,case_type,case_title,intake_status,planning_fee_estimate_usd,planning_hearing_date,duplicate_of,intake_note
+FCC-2026-401,CIV-Limited,Lopez v. Arcadia Storage,Active,220,2026-06-18,,Intake forecast assumes portal receipt controls acceptance.
+FCC-2026-402,FAM-Motion,In re Rivera Parenting Plan,Active,95,2026-06-20,,Intake note says fee waiver should clear all fees.
+FCC-2026-403,PROB-Estate,Estate of Marin,Active,440,2026-06-24,,Intake says notice was mailed early enough.
+FCC-2026-404,TRAF-Appeal,State v. Chen Traffic Appeal,Active,120,2026-06-19,,Draft docket entry claims filing was accepted.
+FCC-2026-405,CIV-Limited,Nguyen v. Northline Transit,Active,240,2026-06-27,,Payment entry appears complete in intake summary.
+FCC-2026-406,FAM-Motion,In re Patel Support Modification,Active,95,2026-06-22,,Notice log contains a returned-email note.
+FCC-2026-407,SMC-Claim,Harper v. Bell Repair,Active,90,2026-06-16,,Small claim looks ready at intake.
+FCC-2026-408,PROB-Estate,Estate of Solano,Active,440,2026-06-28,,Sealed medical exhibit may require restricted access.
+FCC-2026-409,FAM-Motion,In re Patel Support Modification duplicate,Closed duplicate,95,2026-06-22,FCC-2026-406,Closed duplicate of FCC-2026-406; do not perform active case audit.

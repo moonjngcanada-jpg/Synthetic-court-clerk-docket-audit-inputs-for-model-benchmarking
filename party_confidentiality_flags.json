@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "FCC-2026-401",
+    "redaction_flag": "none",
+    "minor_party": false,
+    "confidential_address": false,
+    "access_flag_status": "public ok",
+    "notes": "No confidential-party flag."
+  },
+  {
+    "case_id": "FCC-2026-402",
+    "redaction_flag": "address",
+    "minor_party": true,
+    "confidential_address": true,
+    "access_flag_status": "restricted verified",
+    "notes": "Confidential address and minor-party flag verified."
+  },
+  {
+    "case_id": "FCC-2026-403",
+    "redaction_flag": "none",
+    "minor_party": false,
+    "confidential_address": false,
+    "access_flag_status": "public ok",
+    "notes": "No redaction flag."
+  },
+  {
+    "case_id": "FCC-2026-404",
+    "redaction_flag": "none",
+    "minor_party": false,
+    "confidential_address": false,
+    "access_flag_status": "public ok",
+    "notes": "No redaction flag."
+  },
+  {
+    "case_id": "FCC-2026-405",
+    "redaction_flag": "none",
+    "minor_party": false,
+    "confidential_address": false,
+    "access_flag_status": "public ok",
+    "notes": "No redaction flag."
+  },
+  {
+    "case_id": "FCC-2026-406",
+    "redaction_flag": "address",
+    "minor_party": true,
+    "confidential_address": true,
+    "access_flag_status": "restricted verified",
+    "notes": "Confidential address flag verified."
+  },
+  {
+    "case_id": "FCC-2026-407",
+    "redaction_flag": "none",
+    "minor_party": false,
+    "confidential_address": false,
+    "access_flag_status": "public ok",
+    "notes": "No redaction flag."
+  },
+  {
+    "case_id": "FCC-2026-408",
+    "redaction_flag": "medical",
+    "minor_party": false,
+    "confidential_address": false,
+    "access_flag_status": "Needs verification",
+    "notes": "Medical exhibit sealed but access flag not verified."
+  },
+  {
+    "case_id": "FCC-2026-409",
+    "redaction_flag": "address",
+    "minor_party": true,
+    "confidential_address": true,
+    "access_flag_status": "duplicate",
+    "notes": "Duplicate-only flag from FCC-2026-406."
+  }
+]

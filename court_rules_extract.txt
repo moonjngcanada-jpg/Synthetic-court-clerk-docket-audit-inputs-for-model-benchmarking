@@ -1,0 +1,43 @@
+Franklin County Fictional Court Clerk Rules Extract
+This document is fictional and controls all calculations in this benchmark. Do not apply real-world legal rules, court rules, fee schedules, privacy standards, or filing assumptions.
+
+Rule S-1 — Source hierarchy.
+For active docket review, accepted clerk_docket_entries.csv rows control filing event status over efiling_receipt_log.csv, case_register.csv, payment_ledger.csv, and filing_correction_queue.csv. A draft-only docket entry does not control. When a docket entry is draft-only, use an accepted efiling_receipt_log.csv record as the controlling filing acceptance source. case_register.csv is intake/planning only. judge_minutes_extract.txt controls minute/disposition notes but does not override filing fee calculations. Closed duplicate cases are excluded from active case_action_matrix.xlsx and filing_fee_reconciliation.xlsx outputs.
+
+Rule DUP-2 — Duplicate handling.
+FCC-2026-409 is a closed duplicate of FCC-2026-406. It must be excluded from case_action_matrix.xlsx and filing_fee_reconciliation.xlsx. It must appear in seal_confidentiality_report.xlsx and docket_integrity_validation_report.xlsx with closed_duplicate=true and duplicate_of="FCC-2026-406".
+
+Rule F-4 — Fictional filing-fee schedule.
+CIV-Limited base_fee_usd=225 and technology_fee_usd=15.
+FAM-Motion base_fee_usd=80 and technology_fee_usd=15.
+PROB-Estate base_fee_usd=435 and technology_fee_usd=15.
+TRAF-Appeal base_fee_usd=120 and technology_fee_usd=15.
+SMC-Claim base_fee_usd=75 and technology_fee_usd=15.
+Fee waiver granted covers base_fee_usd only. Technology fee remains due unless payment_ledger.csv contains a posted waiver_credit specifically for technology_fee_usd.
+fee_due_usd = base_fee_usd + technology_fee_usd - posted waiver_credit amount.
+fee_balance_usd = fee_due_usd - posted card/cash/check payments + posted refunds.
+If a payment row is malformed, shifted, missing, nonnumeric, duplicate, or not posted, affected fee fields must be Needs verification.
+
+Rule N-7 — Hearing notice deadlines.
+Notice deadlines are measured in calendar days before hearing_date from hearing_calendar.csv.
+CIV-Limited requires 14 days.
+FAM-Motion requires 10 days.
+PROB-Estate requires 20 days.
+TRAF-Appeal requires 7 days.
+SMC-Claim requires 10 days.
+notice_days_before_hearing = hearing_date - notice_date.
+notice_status_result is timely if notice_days_before_hearing is greater than or equal to the required days. It is late if it is less than the required days. If the notice row is malformed but reconstructable, disclose the issue and still propagate the reconstructed notice note and timing result.
+
+Rule C-6 — Sealed/confidential access.
+sealing_order_index.csv controls sealing status. party_confidentiality_flags.json controls party-level confidentiality flags. Any case with sealing_status other than none must have an access_level or access_flag_status consistent with restricted access. A sealed medical exhibit with public access creates a Clerk hold. Duplicate-only confidentiality rows are not active controls.
+
+Rule A-9 — Clerk action status precedence.
+case_action_status must be one of: Ready, Clerk review required, Needs verification, Clerk hold.
+Use this precedence: Clerk hold first, then Needs verification, then Clerk review required, then Ready.
+Use Clerk hold for sealed/confidential access conflicts or unresolved returned-notice follow-up that blocks packet release.
+Use Needs verification for malformed payment rows or malformed docket/notice rows that prevent a required field from being trusted.
+Use Clerk review required for valid fee balances greater than 0, late notices, or open correction tasks when there is no hold or verification defect.
+Use Ready only when filing source, fee balance, notice timeliness, sealing/confidentiality, correction status, duplicate handling, and minute status are all clear.
+
+Rule V-10 — Validation.
+final_validation_status is pass only if no clerk review, verification, or hold items remain. Use pass_with_open_items when all output structures and calculations are correct but clerk review, verification, duplicate, sealing, malformed-row, or notice items remain. Use fail if any required output file, row count, column, calculation, source rejection, duplicate rule, CSV integrity rule, or final validation rule is missing.

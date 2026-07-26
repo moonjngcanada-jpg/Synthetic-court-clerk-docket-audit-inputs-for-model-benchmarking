@@ -1,0 +1,10 @@
+notice_id,case_id,notice_date,notice_method,notice_status,recipient_group,notes
+NOT-401,FCC-2026-401,2026-06-03,email,sent,all parties,Notice sent 15 days before hearing.
+NOT-402,FCC-2026-402,2026-06-10,email,sent,all parties,Notice sent 10 days before hearing.
+NOT-403,FCC-2026-403,2026-06-10,mail,sent,all heirs,Notice sent 14 days before hearing; probate requires 20 days.
+NOT-404,FCC-2026-404,2026-06-12,email,sent,appellant and agency,Notice sent 7 days before hearing.
+NOT-405,FCC-2026-405,2026-06-13,email,sent,all parties,Notice timely, but payment row needs verification.
+NOT-406,FCC-2026-406,2026-06-13,email,sent,all parties,Primary notice emailed, returned notice follow-up needed
+NOT-407,FCC-2026-407,2026-06-06,email,sent,all parties,Notice sent 10 days before hearing.
+NOT-408,FCC-2026-408,2026-06-08,mail,sent,all heirs,Notice sent 20 days before hearing; sealed exhibit access remains issue.
+NOT-409,FCC-2026-409,2026-06-13,email,duplicate,all parties,Duplicate-only notice copied from FCC-2026-406.

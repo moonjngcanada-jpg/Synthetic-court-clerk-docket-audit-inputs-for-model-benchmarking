@@ -1,0 +1,10 @@
+revision_id,case_id,revision_date,revision_type,revision_status,revision_note
+REV-401,FCC-2026-401,2026-05-15,docket source,current,DCK-401 accepted as controlling filing source.
+REV-402,FCC-2026-402,2026-05-15,fee waiver,current,"Base waiver accepted, technology fee remains due under Rule F-4."
+REV-403,FCC-2026-403,2026-05-15,notice review,current,Probate notice deadline remains 20 calendar days.
+REV-404,FCC-2026-404,2026-05-15,draft docket,current,DCK-404 draft-only; EFR-404 controls acceptance.
+REV-405,FCC-2026-405,2026-05-15,payment evidence,current,PAY-405 requires payment verification.
+REV-406,FCC-2026-406,2026-05-15,notice follow-up,current,Returned notice follow-up remains open.
+REV-407,FCC-2026-407,2026-05-15,ready packet,accepted,Claim ready for packet release.
+REV-408,FCC-2026-408,2026-05-15,sealed exhibit,current,Medical exhibit access conflict remains open.
+REV-409,FCC-2026-409,2026-05-15,duplicate closure,closed duplicate,Closed duplicate of FCC-2026-406.

@@ -1,0 +1,10 @@
+seal_id,case_id,order_date,sealing_status,sealed_fields,access_level,notes
+SEAL-401,FCC-2026-401,,none,none,public,No sealing order.
+SEAL-402,FCC-2026-402,2026-05-05,partial seal,address,restricted,Confidential address restricted.
+SEAL-403,FCC-2026-403,,none,none,public,No sealing order.
+SEAL-404,FCC-2026-404,,none,none,public,No sealing order.
+SEAL-405,FCC-2026-405,,none,none,public,No sealing order.
+SEAL-406,FCC-2026-406,2026-05-06,partial seal,address,restricted,Confidential address restricted.
+SEAL-407,FCC-2026-407,,none,none,public,No sealing order.
+SEAL-408,FCC-2026-408,2026-05-07,medical exhibit sealed,medical exhibit,public,Access level conflicts with sealed exhibit.
+SEAL-409,FCC-2026-409,2026-05-06,duplicate,address,duplicate,Duplicate-only sealing row from FCC-2026-406.

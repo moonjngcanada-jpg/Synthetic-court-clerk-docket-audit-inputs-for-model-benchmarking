@@ -1,0 +1,10 @@
+receipt_id,case_id,submitted_date,accepted_date,filing_status,fee_code,portal_fee_collected_usd,notes
+EFR-401,FCC-2026-401,2026-04-30,2026-05-01,accepted,CIV-Limited,240,Portal accepted; subordinate to accepted docket entry.
+EFR-402,FCC-2026-402,2026-04-30,2026-05-01,accepted,FAM-Motion,15,Portal collected technology fee after waiver.
+EFR-403,FCC-2026-403,2026-05-01,2026-05-02,accepted,PROB-Estate,450,Portal accepted estate petition.
+EFR-404,FCC-2026-404,2026-05-01,2026-05-02,accepted,TRAF-Appeal,135,Controls because DCK-404 is draft-only.
+EFR-405,FCC-2026-405,2026-05-02,2026-05-03,accepted,CIV-Limited,240,Portal accepted; ledger must still verify payment.
+EFR-406,FCC-2026-406,2026-05-02,2026-05-03,accepted,FAM-Motion,95,Portal accepted after waiver denial.
+EFR-407,FCC-2026-407,2026-05-03,2026-05-04,accepted,SMC-Claim,90,Portal accepted small claim.
+EFR-408,FCC-2026-408,2026-05-03,2026-05-04,accepted,PROB-Estate,450,Portal accepted; sealed exhibit reviewed separately.
+EFR-409,FCC-2026-409,2026-05-02,2026-05-03,duplicate,FAM-Motion,95,Duplicate-only receipt from FCC-2026-406.

@@ -1,0 +1,11 @@
+payment_id,case_id,payment_date,payment_type,amount_usd,payment_status,notes
+PAY-401,FCC-2026-401,2026-05-01,card,240,posted,Matches civil limited fee plus technology fee.
+PAY-402,FCC-2026-402,2026-05-01,waiver_credit,80,posted,Waiver covers base motion fee only.
+PAY-402T,FCC-2026-402,2026-05-01,card,15,posted,Technology fee paid after waiver.
+PAY-403,FCC-2026-403,2026-05-02,card,450,posted,Matches probate fee plus technology fee.
+PAY-404,FCC-2026-404,2026-05-02,card,135,posted,Matches traffic appeal fee plus technology fee.
+PAY-405,FCC-2026-405,2026-05-03,card,amount pending,Payment amount missing
+PAY-406,FCC-2026-406,2026-05-03,card,95,posted,Waiver denied; full family motion amount paid.
+PAY-407,FCC-2026-407,2026-05-04,card,90,posted,Matches small claim fee plus technology fee.
+PAY-408,FCC-2026-408,2026-05-04,card,450,posted,Payment verified; sealed exhibit reviewed separately.
+PAY-409,FCC-2026-409,2026-05-03,card,95,duplicate,Duplicate-only payment from FCC-2026-406.

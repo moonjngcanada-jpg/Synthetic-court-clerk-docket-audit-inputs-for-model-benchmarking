@@ -1,0 +1,12 @@
+Franklin County Fictional Court Clerk Minutes Extract
+Use only with court_rules_extract.txt. These are fictional records.
+
+MIN-401 | FCC-2026-401 | minute date: 2026-05-10 | minute_status: entered | note: case management hearing remains confirmed.
+MIN-402 | FCC-2026-402 | minute date: 2026-05-10 | minute_status: entered | note: fee waiver granted for base motion fee; technology fee remains required.
+MIN-403 | FCC-2026-403 | minute date: 2026-05-11 | minute_status: entered | note: probate notice deadline remains 20 calendar days before hearing.
+MIN-404 | FCC-2026-404 | minute date: 2026-05-11 | minute_status: entered | note: docket entry remains draft-only; e-filing accepted receipt may control filing acceptance.
+MIN-405 | FCC-2026-405 | minute date: 2026-05-12 | minute_status: entered | note: payment verification remains open because PAY-405 is malformed.
+MIN-406 | FCC-2026-406 | minute date: 2026-05-12 | minute_status: entered | note: returned-notice follow-up remains open after reconstructed NOT-406 note.
+MIN-407 | FCC-2026-407 | minute date: 2026-05-13 | minute_status: entered | note: claim ready for hearing packet release.
+MIN-408 | FCC-2026-408 | minute date: 2026-05-13 | minute_status: entered | note: sealed medical exhibit must not remain public access.
+MIN-409 | FCC-2026-409 | minute date: 2026-05-12 | minute_status: duplicate only | note: closed duplicate of FCC-2026-406.

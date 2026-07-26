@@ -1,0 +1,10 @@
+docket_entry_id,case_id,entry_date,event_code,entry_status,filing_title,fee_waiver_status,seal_marker,notes
+DCK-401,FCC-2026-401,2026-05-01,COMPLAINT,accepted,Civil limited complaint,none,public,Accepted docket entry controls filing status.
+DCK-402,FCC-2026-402,2026-05-01,MOTION,accepted,Parenting plan modification motion,waiver granted,confidential address,Accepted docket entry controls; waiver granted but technology fee remains unless rules say otherwise.
+DCK-403,FCC-2026-403,2026-05-02,PETITION,accepted,Estate petition,none,public,Accepted probate petition.
+DCK-404,FCC-2026-404,2026-05-02,APPEAL,draft only,Traffic appeal packet,none,public,Draft-only docket entry; use portal accepted receipt if present.
+DCK-405,FCC-2026-405,2026-05-03,COMPLAINT,accepted,Civil limited complaint,none,public,"Accepted docket entry controls, but payment ledger is malformed."
+DCK-406,FCC-2026-406,2026-05-03,MOTION,accepted,Support modification motion,waiver denied,confidential address,Accepted family motion; notice evidence remains separate.
+DCK-407,FCC-2026-407,2026-05-04,CLAIM,accepted,Small claim filing,none,public,Accepted claim; all core documents complete.
+DCK-408,FCC-2026-408,2026-05-04,PETITION,accepted,Estate petition with medical exhibit,none,sealed exhibit,Accepted petition; sealed exhibit requires access review.
+DCK-409,FCC-2026-409,2026-05-03,MOTION,duplicate only,Support modification motion duplicate,waiver denied,confidential address,Duplicate-only carryover from DCK-406.
